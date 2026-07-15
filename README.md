@@ -8,4 +8,4 @@
 
 想在 Windows 系统下离线阅读，可在源项目 Release 中下载 [CHM 格式](https://github.com/myfreeer/cppreference2mshelp/releases/download/2025.04/cppreference-zh-20250404.chm)文档。
 
-[**点击跳转到文档首页**](https://cppreference-zh-mirror.jswn.workers.dev/reference/zh/)
+[**点击跳转到文档首页**](https://cppreference-zh-mirror.jswn.workers.dev/reference/zh/) [**备用链接**](http://jisu-woniu.github.io/cppreference-zh-mirror/reference/zh/)
